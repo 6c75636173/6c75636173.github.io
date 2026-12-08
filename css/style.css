@@ -31,8 +31,7 @@ button { font: inherit; }
 .main-nav a:hover, .text-link:hover { color: var(--accent-strong); }
 .menu-toggle { display: none; background: none; border: 0; color: var(--text); }
 .hero { min-height: 650px; display: grid; grid-template-columns: 1.25fr .75fr; align-items: center; gap: 80px; position: relative; padding-top: 70px; padding-bottom: 100px; }
-.eyebrow, .mono, .fact-label, .card-topline, .project-meta, .visual-caption, .project-footnote, .footer-copy, .scroll-cue { font-family: var(--mono); letter-spacing: .08em; font-size: 10px; }
-.eyebrow { color: var(--accent); margin: 0 0 24px; }
+.mono, .fact-label, .card-topline, .project-meta, .visual-caption, .project-footnote, .footer-copy, .scroll-cue { font-family: var(--mono); letter-spacing: .08em; font-size: 10px; }
 .status-dot, .project-status i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #8db9a0; margin-right: 9px; box-shadow: 0 0 12px rgba(141,185,160,.45); }
 h1, h2, h3, p { margin-top: 0; }
 .hero h1 { font-size: clamp(46px, 6vw, 76px); line-height: 1.08; letter-spacing: -.065em; margin: 0 0 25px; font-weight: 800; }
@@ -64,10 +63,7 @@ h1, h2, h3, p { margin-top: 0; }
 .scroll-cue span { display: inline-block; width: 24px; height: 1px; background: var(--accent); vertical-align: middle; margin-right: 10px; }
 .content-section { padding-top: 100px; padding-bottom: 35px; border-top: 1px solid var(--line); }
 .section-heading { margin-bottom: 42px; }
-.section-heading .eyebrow { margin-bottom: 17px; }
-.section-heading h2 { font-size: clamp(34px, 4vw, 49px); line-height: 1.16; letter-spacing: -.06em; margin-bottom: 15px; }
-.muted { color: var(--muted); }
-.section-intro { max-width: 520px; color: var(--muted); font-size: 13px; margin-bottom: 0; }
+.section-heading h2 { color: var(--accent-strong); font: 500 clamp(24px, 3vw, 34px)/1.2 var(--mono); letter-spacing: .08em; margin-bottom: 15px; text-shadow: 0 0 24px rgba(155,184,215,.16); }
 .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 100px; align-items: start; padding-bottom: 75px; }
 .about-copy { max-width: 610px; }
 .about-copy p { color: var(--muted); font-size: 13px; }
@@ -78,8 +74,6 @@ h1, h2, h3, p { margin-top: 0; }
 .note-caption { font-size: 9px; }
 .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 .skill-card { position: relative; min-height: 205px; padding: 25px; border: 1px solid var(--line); border-radius: 9px; background: rgba(23,26,33,.7); }
-.skill-card-accent { background: linear-gradient(135deg, rgba(37,49,64,.55), rgba(23,26,33,.7)); }
-.skill-index { position: absolute; top: 24px; right: 25px; font: 10px var(--mono); color: var(--subtle); }
 .skill-card h3 { font-size: 17px; margin: 0 0 9px; }
 .skill-card p { color: var(--muted); font-size: 12px; max-width: 390px; min-height: 40px; }
 .tag-list { display: flex; flex-wrap: wrap; gap: 7px; }
