@@ -1,0 +1,21 @@
+# Configuration personnelle : clé API TMDB, mot de passe, chemins de tes disques
+config.json
+.env
+secret.key
+
+# Build
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Éditeurs et système
+.idea/
+.vscode/
+*.log
+.pytest_cache/
