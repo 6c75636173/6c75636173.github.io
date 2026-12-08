@@ -1,4 +1,4 @@
-# Configuration personnelle : clé API TMDB, mot de passe, chemins de tes disques
+# Configuration personnelle :Mot de passe, chemins de tes disques
 config.json
 .env
 secret.key
