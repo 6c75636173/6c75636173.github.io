@@ -3,64 +3,49 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111318">
+  <meta name="theme-color" content="#0c0a18">
   <meta name="description" content="Portfolio de 6c75636173 — développement web, applications, scripting et data.">
   <title>6c75636173 — Développeur</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=7">
   <script src="js/script.js" defer></script>
 </head>
 <body>
-  <div class="page-glow" aria-hidden="true"></div>
+  <div class="nebula" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <canvas id="stars" class="stars" aria-hidden="true"></canvas>
   <header class="site-header">
-    <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
-      <span class="brand-mark">6</span>
-      <span>6c75636173<span class="brand-dot">.</span></span>
-    </a>
     <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
       <span></span><span></span>
     </button>
     <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
-      <a href="#projets">Projets</a>
-      <a href="#competences">Outils</a>
+      <a href="#projets">Missions</a>
+      <a href="#competences">Équipement</a>
     </nav>
   </header>
 
   <main>
     <section class="hero section-wrap" id="accueil">
-      <div class="hero-copy reveal">
-        <h1>Créer, <span class="accent-text">apprendre</span><br>et <span class="accent-text">construire</span><br>grâce à l'<span class="accent-text">IA.</span></h1>
-        <p class="hero-lead">Bonjour, moi c'est <strong>6c75636173</strong>. Je suis un créateur débutant passionné par la programmation, le développement d'applications et l'automatisation.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projets">Découvrir mes projets <span aria-hidden="true">↓</span></a>
-          <a class="button button-quiet" href="https://github.com/6c75636173" target="_blank" rel="noreferrer">Mon GitHub <span aria-hidden="true">↗</span></a>
+      <div class="hero-scene reveal">
+        <img class="operator-art" src="assets/operator-scene.svg" alt="" aria-hidden="true">
+        <div class="hero-scene-copy">
+          <h1><span class="accent-text">Créer</span>, <span class="accent-text">apprendre</span><br>et <span class="accent-text">construire</span><br>grâce à l'<span class="accent-text">IA</span>.</h1>
+          <p class="hero-lead">Moi, c'est <strong>6c75636173</strong>. Je transforme ma curiosité pour la programmation en projets concrets : applications, outils et expériences, une mission après l’autre.</p>
         </div>
       </div>
-      <aside class="hero-card reveal" aria-label="Résumé du profil">
-        <div class="card-topline"><span>PROFIL / 001</span><span class="live-label">EN CONSTRUCTION</span></div>
-        <div class="avatar-placeholder" aria-hidden="true">6</div>
-        <h2>6c75636173</h2>
-        <p>Développement web · Applicatif · Scripting · Data</p>
-        <div class="card-divider"></div>
-        <div class="quick-facts">
-          <div><span class="fact-label">FOCUS</span><strong>Développement</strong></div>
-          <div><span class="fact-label">PROJET ACTUEL</span><strong>Android / Kotlin</strong></div>
-          <div><span class="fact-label">APPRENTISSAGE</span><strong>Data & IA</strong></div>
-        </div>
-        <a class="card-link" href="https://github.com/6c75636173" target="_blank" rel="noreferrer">Voir le profil GitHub <span>↗</span></a>
-      </aside>
     </section>
 
 
     <section class="content-section section-wrap" id="projets">
+      <img class="deco deco-rocket" src="assets/rocket.svg" alt="" aria-hidden="true">
+      <img class="deco deco-ufo" src="assets/ufo.svg" alt="" aria-hidden="true">
       <div class="section-heading reveal">
-        <h2>PROJETS</h2>
+        <h2>Projets</h2>
       </div>
       <article class="project-card reveal">
-        <div class="project-visual project-visual-home">
+        <div class="project-visual">
           <div class="home-reel-preview" aria-hidden="true">
             <div class="home-reel-header"><strong><span>H</span> HOMEREEL</strong><span class="home-reel-search">⌕</span></div>
             <div class="home-reel-nav"><span>FILMS</span><span>SÉRIES</span><span>CONTINUER</span></div>
@@ -72,7 +57,6 @@
             </div>
             <div class="home-reel-footer"><span>VOTRE BIBLIOTHÈQUE</span><span>4 TITRES</span></div>
           </div>
-          <span class="visual-caption">HOMEREEL / 1.6.0</span>
         </div>
         <div class="project-info">
           <div class="project-meta"><span>MÉDIATHÈQUE LOCALE</span><span>PYTHON · FLASK</span></div>
@@ -91,7 +75,6 @@
             <div class="bot-command"><span>/leaderboard</span><strong>Classements du serveur</strong></div>
             <div class="bot-preview-footer">54 COMMANDES · DISCORD.PY</div>
           </div>
-          <span class="visual-caption">BOT / DISCORD</span>
         </div>
         <div class="project-info">
           <div class="project-meta"><span>BOT DISCORD</span><span>54 COMMANDES</span></div>
@@ -112,7 +95,6 @@
             </div>
             <div class="dmx-preview-footer"><span>3 APPAREILS</span><span>DMX 01–21</span></div>
           </div>
-          <span class="visual-caption">ART-NET / DMX</span>
         </div>
         <div class="project-info">
           <div class="project-meta"><span>APPLICATION DE BUREAU</span><span>C++ · QT</span></div>
@@ -130,7 +112,6 @@
             <div class="music-lines"><i></i><i></i><i></i></div>
             <div class="music-controls"><span>‹</span><span class="play">Ⅱ</span><span>›</span></div>
           </div>
-          <span class="visual-caption">ANDROID / KOTLIN</span>
         </div>
         <div class="project-info">
           <div class="project-meta"><span>APPLICATION ANDROID</span><span>LECTURE LOCALE</span></div>
@@ -143,8 +124,10 @@
     </section>
 
     <section class="content-section section-wrap" id="competences">
+      <img class="deco deco-sat" src="assets/satellite.svg" alt="" aria-hidden="true">
       <div class="section-heading reveal">
-        <h2>OUTILS</h2>
+        <h2>Compétences & outils</h2>
+        <p class="section-intro">Les langages et technologies que j’utilise ou que je continue d’explorer.</p>
       </div>
       <div class="skills-grid">
         <article class="skill-card reveal">
@@ -174,9 +157,8 @@
   </main>
 
   <footer class="site-footer section-wrap">
-    <a class="brand footer-brand" href="#accueil"><span class="brand-mark">6</span><span>6c75636173<span class="brand-dot">.</span></span></a>
-    <p>Conçu avec curiosité et beaucoup de code.</p>
-    <span class="mono footer-copy">© <span id="year"></span> — TOUS DROITS RÉSERVÉS</span>
+    <p>Conçu avec curiosité, projet après projet.</p>
+    <span class="footer-copy">Copyright © <span id="year"></span></span>
   </footer>
 </body>
 </html>
