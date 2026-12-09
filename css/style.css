@@ -209,6 +209,20 @@ h1, h2, h3, p { margin-top: 0; }
 .skill-card p { color: #b2b8b2; }
 .small-disclaimer { color: #939b94; }
 .footer-copy { color: #9ba198; }
+.footer-legal { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px 14px; font-size: 10px; }
+.footer-legal a { color: #b2b8b2; text-decoration: underline; text-decoration-color: rgba(178,184,178,.45); text-underline-offset: 3px; }
+.footer-legal a:hover { color: #f0bf61; text-decoration-color: currentColor; }
+.legal-page { max-width: 860px; padding-top: 55px; padding-bottom: 75px; }
+.legal-back { display: inline-flex; margin-bottom: 24px; color: #e9bc67; font-size: 12px; font-weight: 700; }
+.legal-page h1 { margin-bottom: 12px; color: var(--text); font: 800 clamp(38px, 7vw, 64px)/1 "Barlow Condensed", var(--sans); text-transform: uppercase; }
+.legal-lead { max-width: 680px; margin-bottom: 32px; color: var(--muted); font-size: 13px; }
+.legal-section { margin-top: 18px; padding: 25px 28px; border: 1px solid #3c4540; border-radius: 16px; background: rgba(20,25,24,.8); }
+.legal-section h2 { margin-bottom: 14px; color: #e3c179; font: 700 25px/1.2 "Barlow Condensed", var(--sans); text-transform: uppercase; }
+.legal-section h3 { margin: 20px 0 7px; color: var(--text); font-size: 14px; }
+.legal-section p { color: #b2b8b2; font-size: 12px; }
+.legal-section p:last-child { margin-bottom: 0; }
+.legal-section a { color: #e9bc67; text-decoration: underline; text-underline-offset: 3px; }
+.legal-section a:hover { color: #fff3d4; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .project-card, .skill-card {
     transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
@@ -225,6 +239,7 @@ h1, h2, h3, p { margin-top: 0; }
 @media (max-width: 600px) {
   .project-info h3 { font-size: 28px; }
   .project-visual { min-height: 270px; }
+  .legal-section { padding: 21px 19px; }
 }
 .hero {
   min-height: 720px;
