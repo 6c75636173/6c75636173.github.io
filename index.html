@@ -10,180 +10,73 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=12">
+  <link rel="stylesheet" href="css/style.css?v=25">
   <script src="js/script.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#accueil" aria-label="6c75636173 — accueil">
-      <span class="brand-mark" aria-hidden="true">D</span>
-      <span class="brand-name">6c75636173<small>OPÉRATEUR INDÉPENDANT</small></span>
-    </a>
-    <div class="system-status"><i aria-hidden="true"></i> SYSTÈME EN LIGNE</div>
-  </header>
-
   <main>
-    <section class="hero section-wrap" id="accueil">
-      <div class="hero-scene reveal">
+    <section class="hero" id="accueil">
+      <div class="hero-scene">
         <img class="hero-poster" src="assets/DEDSEC FANKIT/Posters/WD_PosterTest_V21.jpg" alt="" aria-hidden="true">
-        <div class="hero-sticker-field" aria-hidden="true">
-          <img class="sticker hero-sticker hero-sticker-crew" src="assets/DEDSEC_DESIGNS_2/LOGO_DEDSEC_05.png" alt="">
-          <img class="sticker hero-sticker hero-sticker-hand" src="assets/DEDSEC_DESIGNS_3/DEDSEC_HAND_07_left.png" alt="">
-        </div>
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/DEDSEC FANKIT/Posters/WD_PosterTest_V21.jpg" aria-hidden="true" tabindex="-1">
+          <source src="assets/Watch Dogs 2_ Main Menu Background Video.mp4" type="video/mp4">
+        </video>
         <nav class="game-menu" aria-label="Menu principal">
-          <a class="game-menu-item is-selected" href="#projets">Continuer</a>
-          <a class="game-menu-item" href="#accueil">Profil</a>
-          <a class="game-menu-item" href="#competences">Équipement</a>
+          <a class="game-menu-item" href="projets.html">Projets</a>
+          <a class="game-menu-item is-selected" href="index.html">Profil</a>
+          <a class="game-menu-item" href="equipement.html">Équipement</a>
           <a class="game-menu-item" href="https://github.com/6c75636173" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="game-menu-item" href="legal.html">CGU</a>
         </nav>
-        <section class="hero-scene-copy" aria-labelledby="hero-title">
+        <section class="hero-scene-copy" aria-label="Informations du portfolio">
           <div class="menu-artwork" aria-hidden="true">
             <img src="assets/DEDSEC_DESIGNS_2/LOGO_DEDSEC_05.png" alt="">
           </div>
           <div class="menu-details">
-            <h1 id="hero-title">Créer. Apprendre. Construire.</h1>
-            <p class="hero-lead">Moi, c'est <strong>6c75636173</strong>. Je transforme ma curiosité pour la programmation en projets concrets : applications, outils et expériences, une mission après l’autre.</p>
-            <a class="text-link" href="#projets">Découvrir mes projets <span aria-hidden="true">↘</span></a>
+            <div class="tile-carousel" role="group" aria-label="Cartes de présentation">
+              <div class="tile-slides" id="tile-slides" aria-live="off" aria-atomic="true">
+                <article class="tile-slide" data-carousel-slide data-artwork="assets/DEDSEC_DESIGNS_2/LOGO_DEDSEC_05.png" data-artwork-zoom="1.3">
+                  <h1>Créer. Apprendre. Construire.</h1>
+                  <p class="hero-lead">Moi, c'est <strong>6c75636173</strong>. Je transforme ma curiosité pour la programmation en projets concrets : applications, outils et expériences, une mission après l’autre.</p>
+                  <a class="text-link" href="projets.html">Découvrir mes projets <span aria-hidden="true">↘</span></a>
+                </article>
+                <article class="tile-slide" data-carousel-slide data-artwork="assets/DEDSEC_DESIGNS_1/BRAIN_JAR.png" data-artwork-zoom="1.7" hidden>
+                  <p class="tile-eyebrow">OUTIL D’APPUI</p>
+                  <h2>L’IA dans mes projets</h2>
+                  <p class="hero-lead">Je m’en sers pour explorer des pistes, clarifier une notion ou débloquer un problème. Je vérifie et comprends les résultats avant de les intégrer.</p>
+                </article>
+                <article class="tile-slide" data-carousel-slide data-artwork="assets/DEDSEC_DESIGNS_3/WINDOWS_MESSAGE_07.png" data-artwork-zoom="1.45" hidden>
+                  <p class="tile-eyebrow">DONNÉES PERSONNELLES</p>
+                  <h2>Vie privée</h2>
+                  <blockquote class="tile-quote">« Une donnée personnelle ne se collecte pas “au cas où” : elle doit avoir une raison d’être et être protégée. »</blockquote>
+                </article>
+                <article class="tile-slide" data-carousel-slide data-artwork="assets/DEDSEC_DESIGNS_4/DEDSEC_PHONE_DRIBBLE.png" data-artwork-zoom="1.7" hidden>
+                  <p class="tile-eyebrow">MA MÉTHODE</p>
+                  <h2>De l’idée au résultat</h2>
+                  <p class="hero-lead">Comprendre le besoin, découper le problème, construire une première version, puis tester et améliorer.</p>
+                </article>
+                <article class="tile-slide" data-carousel-slide data-artwork="assets/DEDSEC_DESIGNS_5/LIGHTNING.png" data-artwork-zoom="1.35" hidden>
+                  <p class="tile-eyebrow">À EXPLORER</p>
+                  <h2>Apprendre en continu</h2>
+                  <p class="hero-lead">Android, automatisation, data science et machine learning : des domaines que je souhaite continuer à explorer.</p>
+                </article>
+              </div>
+              <div class="tile-carousel-controls">
+                <button class="tile-carousel-button" type="button" data-carousel-toggle aria-label="Mettre en pause le défilement" aria-pressed="false">Ⅱ</button>
+                <button class="tile-carousel-button" type="button" data-slide-step="-1" aria-label="Tuile précédente" aria-controls="tile-slides">‹</button>
+                <span class="tile-carousel-count" aria-hidden="true">01 / 05</span>
+                <button class="tile-carousel-button" type="button" data-slide-step="1" aria-label="Tuile suivante" aria-controls="tile-slides">›</button>
+              </div>
+            </div>
           </div>
         </section>
         <div class="menu-controls" aria-hidden="true">
           <span><b>↑ ↓</b> NAVIGUER</span>
           <span><b>ENTER</b> SÉLECTIONNER</span>
         </div>
+        <span class="hero-copyright">© <span id="year"></span> — SIGNAL TERMINÉ</span>
       </div>
     </section>
-
-
-    <section class="content-section section-wrap" id="projets">
-      <div class="section-heading reveal">
-        <h2>Missions</h2>
-        <p class="section-intro">Des projets conçus pour résoudre des problèmes concrets et explorer de nouvelles idées.</p>
-        <img class="sticker section-sticker sticker-jar" src="assets/DEDSEC_DESIGNS_1/BRAIN_JAR.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
-      </div>
-      <article class="project-card reveal">
-        <div class="project-visual">
-          <img class="sticker project-sticker sticker-phone" src="assets/DEDSEC_DESIGNS_4/DEDSEC_PHONE_DRIBBLE.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
-          <div class="home-reel-preview" aria-hidden="true">
-            <div class="home-reel-header"><strong><span>H</span> HOMEREEL</strong><span class="home-reel-search">⌕</span></div>
-            <div class="home-reel-nav"><span>FILMS</span><span>SÉRIES</span><span>CONTINUER</span></div>
-            <div class="home-reel-posters">
-              <div class="home-reel-poster poster-blue"><i></i><b>FILM</b></div>
-              <div class="home-reel-poster poster-violet"><i></i><b>SÉRIE</b></div>
-              <div class="home-reel-poster poster-gold"><i></i><b>FILM</b></div>
-              <div class="home-reel-poster poster-green"><i></i><b>SÉRIE</b></div>
-            </div>
-            <div class="home-reel-footer"><span>VOTRE BIBLIOTHÈQUE</span><span>4 TITRES</span></div>
-          </div>
-        </div>
-        <div class="project-info">
-          <div class="project-meta"><span>MÉDIATHÈQUE LOCALE</span><span>PYTHON · FLASK</span></div>
-          <h3>HomeReel</h3>
-          <p>Une médiathèque locale pour films et séries : scan automatique, jaquettes, profils, recherche et lecteur intégré.</p>
-          <div class="tag-list"><span>Python</span><span>Flask</span><span>SQLite</span><span>FFmpeg</span></div>
-          <a class="text-link" href="https://github.com/6c75636173/HomeReel" target="_blank" rel="noreferrer">Voir le dépôt GitHub <span>↗</span></a>
-        </div>
-      </article>
-      <article class="project-card reveal">
-        <div class="project-visual">
-          <img class="sticker project-sticker sticker-hand" src="assets/DEDSEC_DESIGNS_3/DEDSEC_HAND_07_right.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
-          <div class="bot-preview" aria-hidden="true">
-            <div class="bot-preview-head"><span class="bot-avatar">B</span><strong>BLOCK BOT</strong><span class="bot-status">SLASH · FR</span></div>
-            <div class="bot-command"><span>/profil</span><strong>Niveau, XP et inventaire</strong></div>
-            <div class="bot-command"><span>/boutique</span><strong>Économie et marché</strong></div>
-            <div class="bot-command"><span>/leaderboard</span><strong>Classements du serveur</strong></div>
-            <div class="bot-preview-footer">54 COMMANDES · DISCORD.PY</div>
-          </div>
-        </div>
-        <div class="project-info">
-          <div class="project-meta"><span>BOT DISCORD</span><span>54 COMMANDES</span></div>
-          <h3>Block_bot</h3>
-          <p>Un bot Discord en français avec économie, jeux, modération, marché entre joueurs et outils d’administration.</p>
-          <div class="tag-list"><span>Python</span><span>discord.py</span><span>JSON</span></div>
-          <a class="text-link" href="https://github.com/6c75636173/Block_bot" target="_blank" rel="noreferrer">Voir le dépôt GitHub <span>↗</span></a>
-        </div>
-      </article>
-      <article class="project-card reveal">
-        <div class="project-visual">
-          <img class="sticker project-sticker sticker-lightning" src="assets/DEDSEC_DESIGNS_5/LIGHTNING.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
-          <div class="dmx-preview" aria-hidden="true">
-            <div class="dmx-preview-head"><strong>CONSOLE DMX</strong><span>SORTIE ART-NET</span></div>
-            <div class="dmx-devices">
-              <div class="dmx-device"><i class="dmx-lamp lamp-violet"></i><strong>GOBO 01</strong><small>CH 01–06</small><div class="dmx-meter"><i></i><i></i><i></i></div></div>
-              <div class="dmx-device"><i class="dmx-lamp lamp-pink"></i><strong>GOBO 02</strong><small>CH 07–12</small><div class="dmx-meter"><i></i><i></i><i></i></div></div>
-              <div class="dmx-device"><i class="dmx-lamp lamp-blue"></i><strong>DISCO RGB</strong><small>CH 13–21</small><div class="dmx-meter"><i></i><i></i><i></i></div></div>
-            </div>
-            <div class="dmx-preview-footer"><span>3 APPAREILS</span><span>DMX 01–21</span></div>
-          </div>
-        </div>
-        <div class="project-info">
-          <div class="project-meta"><span>APPLICATION DE BUREAU</span><span>C++ · QT</span></div>
-          <h3>Console DMX</h3>
-          <p>Une interface de contrôle pour piloter des projecteurs à gobos et une boule disco via une passerelle Art-Net.</p>
-          <div class="tag-list"><span>C++</span><span>Qt</span><span>Art-Net</span><span>DMX</span></div>
-          <a class="text-link" href="https://github.com/6c75636173/Console_Palais" target="_blank" rel="noreferrer">Voir le dépôt GitHub <span>↗</span></a>
-        </div>
-      </article>
-      <article class="project-card reveal">
-        <div class="project-visual">
-          <img class="sticker project-sticker sticker-reaper" src="assets/DEDSEC_DESIGNS_2/REAPER_ICON.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
-          <div class="music-ui" aria-hidden="true">
-            <div class="music-window"><span></span><span></span><span></span><b>NOW PLAYING</b></div>
-            <div class="album-art"><span>♪</span></div>
-            <div class="music-lines"><i></i><i></i><i></i></div>
-            <div class="music-controls"><span>‹</span><span class="play">Ⅱ</span><span>›</span></div>
-          </div>
-        </div>
-        <div class="project-info">
-          <div class="project-meta"><span>APPLICATION ANDROID</span><span>LECTURE LOCALE</span></div>
-          <h3>Simple Android Music Reader</h3>
-          <p>Un lecteur de musique locale avec lecture en arrière-plan, commandes de lecture et modes aléatoire et répétition.</p>
-          <div class="tag-list"><span>Kotlin</span><span>Jetpack Compose</span><span>Media3</span></div>
-          <a class="text-link" href="https://github.com/6c75636173/Simple_Android_Music_Reader" target="_blank" rel="noreferrer">Voir le dépôt GitHub <span>↗</span></a>
-        </div>
-      </article>
-    </section>
-
-    <section class="content-section section-wrap" id="competences">
-      <div class="section-heading reveal">
-        <h2>Compétences & outils</h2>
-        <p class="section-intro">Les langages et technologies que j’utilise ou que je continue d’explorer.</p>
-        <img class="sticker section-sticker sticker-poison" src="assets/DEDSEC_DESIGNS_5/DEDSEC_POISON.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
-      </div>
-      <div class="skills-grid">
-        <article class="skill-card reveal">
-          <h3>Langages</h3>
-          <p>Kotlin, C#, Java, Python, JavaScript, Lua et C++.</p>
-          <div class="tag-list"><span>Kotlin</span><span>C#</span><span>Java</span><span>Python</span><span>JavaScript</span><span>Lua</span><span>C++</span></div>
-        </article>
-        <article class="skill-card reveal">
-          <h3>Web & frameworks</h3>
-          <p>Création d'interfaces web et découverte du développement applicatif.</p>
-          <div class="tag-list"><span>HTML</span><span>CSS</span><span>ASP.NET MVC</span></div>
-        </article>
-        <article class="skill-card reveal">
-          <h3>Données & outils</h3>
-          <p>Exploration des bases de données, du versionnement et des environnements de développement.</p>
-          <div class="tag-list"><span>MySQL</span><span>Git</span><span>VS Code</span><span>GitHub</span></div>
-        </article>
-        <article class="skill-card reveal">
-          <h3>Centres d'intérêt</h3>
-          <p>Des domaines que je souhaite continuer à approfondir.</p>
-          <div class="tag-list"><span>Android</span><span>Automatisation</span><span>Data Science</span><span>Machine Learning</span></div>
-        </article>
-      </div>
-      <p class="small-disclaimer reveal">Cette liste présente mes technologies d'intérêt et de pratique ; elle ne constitue pas une évaluation de niveau.</p>
-    </section>
-
   </main>
-
-  <footer class="site-footer section-wrap">
-    <p><span class="footer-mark" aria-hidden="true">D</span> Conçu avec curiosité, projet après projet.</p>
-    <span class="footer-copy">© <span id="year"></span> — SIGNAL TERMINÉ</span>
-    <nav class="footer-legal" aria-label="Informations légales">
-      <a href="legal.html#mentions">Mentions légales</a>
-      <a href="legal.html#confidentialite">Confidentialité</a>
-      <a href="legal.html#cookies">Cookies</a>
-    </nav>
-  </footer>
 </body>
 </html>
