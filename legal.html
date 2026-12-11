@@ -6,23 +6,25 @@
   <meta name="theme-color" content="#0b0b0b">
   <meta name="description" content="Mentions légales, informations sur la confidentialité et les cookies de ce portfolio personnel.">
   <title>Informations légales — Portfolio</title>
-  <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.png?v=1" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=28">
+  <link rel="stylesheet" href="css/style.css?v=29">
+  <script src="js/sound-effects.js" defer></script>
 </head>
 <body class="page-legal">
   <header class="site-header">
-    <a class="brand" href="index.html" aria-label="6c75636173 — accueil">
+    <a class="brand" href="index.html" aria-label="6c75636173 — accueil" data-sound-focus="navFocus">
       <span class="brand-mark" aria-hidden="true">D</span>
       <span class="brand-name">6c75636173<small>OPÉRATEUR INDÉPENDANT</small></span>
     </a>
+    <button class="sound-toggle" type="button" data-sound-toggle aria-label="Activer les effets sonores" aria-pressed="false">SON : OFF</button>
     <div class="system-status"><i aria-hidden="true"></i> SYSTÈME EN LIGNE</div>
   </header>
 
   <main class="legal-page section-wrap">
-    <a class="legal-back" href="index.html">← Retour au portfolio</a>
+    <a class="legal-back" href="index.html" data-sound-focus="backAbort">← Retour au portfolio</a>
     <h1>Informations légales</h1>
     <p class="legal-lead">Informations sur l’éditeur, l’hébergement et les traitements de données liés à ce portfolio personnel.</p>
 
@@ -42,6 +44,7 @@
       <p>Lorsqu’une page GitHub Pages est consultée, GitHub indique enregistrer et conserver l’adresse IP du visiteur à des fins de sécurité. Cette opération est gérée par GitHub et non par un outil ajouté au site ; ses modalités et durées de conservation relèvent de GitHub. Pour en savoir plus ou exercer vos droits concernant les données traitées par GitHub, consultez sa <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noreferrer">déclaration de confidentialité</a> ou contactez son assistance.</p>
       <h3>Polices Google Fonts</h3>
       <p>Pour afficher les polices du site, le navigateur les demande aux serveurs de Google Fonts. Cette requête transmet à Google des données techniques, notamment l’adresse IP et les informations nécessaires à la réponse. Les polices sont utilisées pour la présentation du site, sans outil d’analyse associé. Consultez la <a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noreferrer">politique de confidentialité de Google</a> pour connaître ses pratiques et les modalités d’exercice de vos droits.</p>
+      <p>Si vous activez les effets sonores, votre choix est conservé dans le stockage de session du navigateur pour cet onglet afin de le garder entre les pages. Cette préférence n’est pas transmise au site.</p>
       <p>Les liens vers GitHub et les autres sites sont des liens externes : leur consultation relève des politiques de confidentialité de ces services.</p>
     </section>
 
@@ -53,7 +56,7 @@
   </main>
 
   <footer class="site-footer section-wrap">
-    <a class="footer-legal" href="index.html">Retour au portfolio</a>
+    <a class="footer-legal" href="index.html" data-sound-focus="backAbort">Retour au portfolio</a>
   </footer>
 </body>
 </html>

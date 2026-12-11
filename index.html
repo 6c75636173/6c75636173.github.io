@@ -6,12 +6,13 @@
   <meta name="theme-color" content="#0b0b0b">
   <meta name="description" content="Portfolio de 6c75636173 — développement web, applications, scripting et data.">
   <title>6c75636173 — Développeur</title>
-  <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.png?v=1" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=28">
+  <link rel="stylesheet" href="css/style.css?v=29">
   <script src="js/script.js" defer></script>
+  <script src="js/sound-effects.js" defer></script>
 </head>
 <body>
   <main>
@@ -22,11 +23,11 @@
           <source src="assets/Watch Dogs 2_ Main Menu Background Video.mp4" type="video/mp4">
         </video>
         <nav class="game-menu" aria-label="Menu principal">
-          <a class="game-menu-item" href="projets.html">Projets</a>
-          <a class="game-menu-item is-selected" href="profil.html">Profil</a>
-          <a class="game-menu-item" href="equipement.html">Équipement</a>
-          <a class="game-menu-item" href="https://github.com/6c75636173" target="_blank" rel="noreferrer">GitHub</a>
-          <a class="game-menu-item" href="legal.html">CGU</a>
+          <a class="game-menu-item" href="projets.html" data-sound-focus="researchUnlock">Projets</a>
+          <a class="game-menu-item is-selected" href="profil.html" data-sound-focus="profilerLock">Profil</a>
+          <a class="game-menu-item" href="equipement.html" data-sound-focus="nethackScan">Équipement</a>
+          <a class="game-menu-item" href="https://github.com/6c75636173" target="_blank" rel="noreferrer" data-sound-focus="waypointPing">GitHub</a>
+          <a class="game-menu-item" href="legal.html" data-sound-focus="ctosIntrusion">CGU</a>
         </nav>
         <section class="hero-scene-copy" aria-label="Informations du portfolio">
           <div class="menu-artwork" aria-hidden="true">
@@ -38,7 +39,7 @@
                 <article class="tile-slide" data-carousel-slide data-artwork="assets/DEDSEC_DESIGNS_2/LOGO_DEDSEC_05.png" data-artwork-zoom="1.3">
                   <h1>Créer. Apprendre. Construire.</h1>
                   <p class="hero-lead">Moi, c'est <strong>6c75636173</strong>. Je transforme ma curiosité pour la programmation en projets concrets : applications, outils et expériences, une mission après l’autre.</p>
-                  <a class="text-link" href="projets.html">Découvrir mes projets <span aria-hidden="true">↘</span></a>
+                  <a class="text-link" href="projets.html" data-sound-focus="researchUnlock">Découvrir mes projets <span aria-hidden="true">↘</span></a>
                 </article>
                 <article class="tile-slide" data-carousel-slide data-artwork="assets/DEDSEC_DESIGNS_1/BRAIN_JAR.png" data-artwork-zoom="1.7" hidden>
                   <p class="tile-eyebrow">OUTIL D’APPUI</p>
@@ -62,17 +63,18 @@
                 </article>
               </div>
               <div class="tile-carousel-controls">
-                <button class="tile-carousel-button" type="button" data-carousel-toggle aria-label="Mettre en pause le défilement" aria-pressed="false">Ⅱ</button>
-                <button class="tile-carousel-button" type="button" data-slide-step="-1" aria-label="Tuile précédente" aria-controls="tile-slides">‹</button>
+                <button class="tile-carousel-button" type="button" data-carousel-toggle data-sound="selectExec" aria-label="Mettre en pause le défilement" aria-pressed="false">Ⅱ</button>
+                <button class="tile-carousel-button" type="button" data-slide-step="-1" data-sound="tabSwipe" aria-label="Tuile précédente" aria-controls="tile-slides">‹</button>
                 <span class="tile-carousel-count" aria-hidden="true">01 / 05</span>
-                <button class="tile-carousel-button" type="button" data-slide-step="1" aria-label="Tuile suivante" aria-controls="tile-slides">›</button>
+                <button class="tile-carousel-button" type="button" data-slide-step="1" data-sound="tabSwipe" aria-label="Tuile suivante" aria-controls="tile-slides">›</button>
               </div>
             </div>
           </div>
         </section>
-        <div class="menu-controls" aria-hidden="true">
-          <span><b>↑ ↓</b> NAVIGUER</span>
-          <span><b>ENTER</b> SÉLECTIONNER</span>
+        <div class="menu-controls">
+          <span aria-hidden="true"><b>↑ ↓</b> NAVIGUER</span>
+          <span aria-hidden="true"><b>ENTER</b> SÉLECTIONNER</span>
+          <button class="sound-toggle" type="button" data-sound-toggle aria-label="Activer les effets sonores" aria-pressed="false">SON : OFF</button>
         </div>
         <span class="hero-copyright">© <span id="year"></span> — SIGNAL TERMINÉ</span>
       </div>

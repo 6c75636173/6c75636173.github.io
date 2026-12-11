@@ -87,6 +87,22 @@ h1, h2, h3, p { margin-top: 0; }
 .brand-name small { margin-top: 4px; color: var(--subtle); font-size: 8px; letter-spacing: .12em; }
 .system-status { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font: 9px var(--mono); letter-spacing: .08em; }
 .system-status i { width: 7px; height: 7px; border-radius: 50%; background: var(--acid); box-shadow: 0 0 12px rgba(255,255,255,.5); }
+.sound-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 27px;
+  padding: 4px 8px;
+  border: 1px solid #555;
+  background: rgba(15,15,15,.88);
+  color: #ddd;
+  font: 8px var(--mono);
+  letter-spacing: .05em;
+  cursor: pointer;
+}
+.sound-toggle::before { width: 6px; height: 6px; border: 1px solid currentColor; border-radius: 50%; content: ""; }
+.sound-toggle[aria-pressed="true"]::before { background: #fff; box-shadow: 0 0 8px rgba(255,255,255,.6); }
+.sound-toggle:hover, .sound-toggle:focus-visible { border-color: #fff; color: #fff; }
 
 .hero { width: 100%; padding: 0; }
 .hero-scene {
@@ -228,6 +244,7 @@ h1, h2, h3, p { margin-top: 0; }
 .menu-controls { position: absolute; z-index: 3; right: 20px; bottom: 14px; display: flex; gap: 18px; color: #aaa; font: 8px var(--mono); letter-spacing: .04em; }
 .menu-controls span { display: inline-flex; align-items: center; gap: 6px; }
 .menu-controls b { color: #fff; font-weight: 500; }
+.menu-controls .sound-toggle { color: #ddd; }
 .hero-copyright { position: absolute; z-index: 3; bottom: 14px; left: 20px; color: #aaa; font: 8px var(--mono); letter-spacing: .04em; }
 
 .content-section { position: relative; padding-top: 110px; padding-bottom: 20px; }
@@ -455,6 +472,7 @@ h1, h2, h3, p { margin-top: 0; }
   .tile-slide h1, .tile-slide h2 { font-size: clamp(23px, 6vw, 30px); }
   .hero-lead { margin-bottom: 8px; font-size: 10px; }
   .menu-controls { right: 10px; bottom: 12px; gap: 10px; font-size: 7px; }
+  .menu-controls > span { display: none; }
   .hero-copyright { bottom: 12px; left: 10px; font-size: 7px; }
   .content-section { padding-top: 78px; }
   .section-heading { margin-bottom: 25px; }

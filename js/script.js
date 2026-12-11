@@ -22,6 +22,7 @@ if (gameMenu) {
     event.preventDefault();
     const direction = event.key === "ArrowDown" ? 1 : -1;
     const nextIndex = (currentIndex + direction + menuItems.length) % menuItems.length;
+    document.dispatchEvent(new CustomEvent("sound-effect", { detail: "navTick" }));
     menuItems[nextIndex].focus();
   });
 }
@@ -120,6 +121,7 @@ if (tileCarousel) {
   tileCarousel.addEventListener("keydown", (event) => {
     if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
     event.preventDefault();
+    document.dispatchEvent(new CustomEvent("sound-effect", { detail: "tabSwipe" }));
     showSlide(activeIndex + (event.key === "ArrowRight" ? 1 : -1), true);
   });
 
