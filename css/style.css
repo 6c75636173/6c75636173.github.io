@@ -1,3 +1,39 @@
+@font-face {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/barlow-condensed-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("../assets/fonts/barlow-condensed-latin-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/dm-mono-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/dm-mono-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../assets/fonts/manrope-latin-variable.woff2") format("woff2");
+}
+
 :root {
   color-scheme: dark;
   --ink: #0b0b0b;
@@ -37,10 +73,10 @@ body::before {
   content: "";
   pointer-events: none;
 }
-body.page-projects { --page-scene: url("../assets/DEDSEC%20FANKIT/Posters/WD_PosterTest2_V21.jpg"); }
-body.page-profile { --page-scene: url("../assets/DEDSEC%20FANKIT/Posters/WD_PosterTest3_V21.jpg"); }
-body.page-equipment { --page-scene: url("../assets/DEDSEC%20FANKIT/Posters/WD_PosterTest4_V21.jpg"); }
-body.page-legal { --page-scene: url("../assets/DEDSEC%20FANKIT/Posters/WD_PosterTest_V21.jpg"); }
+body.page-projects { --page-scene: url("../assets/DEDSEC%20FANKIT/Posters/WD_PosterTest2_V21.webp"); }
+body.page-profile { --page-scene: url("../assets/DEDSEC%20FANKIT/Posters/WD_PosterTest3_V21.webp"); }
+body.page-equipment { --page-scene: url("../assets/DEDSEC%20FANKIT/Posters/WD_PosterTest4_V21.webp"); }
+body.page-legal { --page-scene: url("../assets/DEDSEC%20FANKIT/Posters/WD_PosterTest_V21.webp"); }
 body.page-projects::before,
 body.page-profile::before,
 body.page-equipment::before,
@@ -448,10 +484,10 @@ h1, h2, h3, p { margin-top: 0; }
   .project-info h2 { font-size: 38px; }
 }
 @media (max-width: 600px) {
-  body.page-projects { --page-scene: url("../assets/DEDSEC%20FANKIT/Wallpapers/Mobile/WD_2_MB_1920X1080.jpg"); }
-  body.page-profile { --page-scene: url("../assets/DEDSEC%20FANKIT/Wallpapers/Mobile/WD_3_MB_1920X1080.jpg"); }
-  body.page-equipment { --page-scene: url("../assets/DEDSEC%20FANKIT/Wallpapers/Mobile/WD_4_MB_1920X1080.jpg"); }
-  body.page-legal { --page-scene: url("../assets/DEDSEC%20FANKIT/Wallpapers/Mobile/WD_1_MB_1920X1080.jpg"); }
+  body.page-projects { --page-scene: url("../assets/DEDSEC%20FANKIT/Wallpapers/Mobile/WD_2_MB_1920X1080.webp"); }
+  body.page-profile { --page-scene: url("../assets/DEDSEC%20FANKIT/Wallpapers/Mobile/WD_3_MB_1920X1080.webp"); }
+  body.page-equipment { --page-scene: url("../assets/DEDSEC%20FANKIT/Wallpapers/Mobile/WD_4_MB_1920X1080.webp"); }
+  body.page-legal { --page-scene: url("../assets/DEDSEC%20FANKIT/Wallpapers/Mobile/WD_1_MB_1920X1080.webp"); }
   html { scroll-padding-top: 75px; }
   .section-wrap { width: min(100% - 34px, var(--max)); }
   .site-header { min-height: 66px; padding-inline: 17px; }
