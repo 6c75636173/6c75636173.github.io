@@ -61,6 +61,19 @@ const playSound = (name) => {
   }
 };
 
+const preloadSound = (name) => {
+  const file = soundEffectFiles[name];
+  if (!soundEnabled || !file) return;
+
+  let player = audioPlayers.get(name);
+  if (!player) {
+    player = new Audio(`assets/SOUND_EFFECT/${file}`);
+    audioPlayers.set(name, player);
+  }
+  player.preload = "auto";
+  player.load();
+};
+
 const soundTargetFor = (target) => {
   if (!(target instanceof Element)) return null;
   return target.closest("[data-sound-focus], .game-menu-item");
@@ -91,6 +104,7 @@ document.addEventListener("pointerover", (event) => {
   const target = soundTargetFor(event.target);
   if (!target || (event.relatedTarget instanceof Node && target.contains(event.relatedTarget))) return;
   playSound(target.dataset.soundFocus || "navFocus");
+  preloadSound(target.dataset.soundSelect);
 });
 
 document.addEventListener("focusin", (event) => {
@@ -98,13 +112,36 @@ document.addEventListener("focusin", (event) => {
   if (!target) return;
   if (target.matches(".game-menu-item") && keyboardMenuMove) {
     keyboardMenuMove = false;
+    preloadSound(target.dataset.soundSelect);
     return;
   }
   playSound(target.dataset.soundFocus || "navFocus");
+  preloadSound(target.dataset.soundSelect);
 });
 
 document.addEventListener("click", (event) => {
   if (!(event.target instanceof Element)) return;
+  const selection = event.target.closest("[data-sound-select]");
+  if (selection && soundEnabled) {
+    const soundName = selection.dataset.soundSelect;
+    if (
+      selection instanceof HTMLAnchorElement
+      && selection.target !== "_blank"
+      && event.button === 0
+      && !event.metaKey
+      && !event.ctrlKey
+      && !event.shiftKey
+      && !event.altKey
+    ) {
+      event.preventDefault();
+      playSound(soundName);
+      window.setTimeout(() => window.location.assign(selection.href), 220);
+      return;
+    }
+    playSound(soundName);
+    return;
+  }
+
   const target = event.target.closest("[data-sound]");
   if (target) playSound(target.dataset.sound);
 });
