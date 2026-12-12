@@ -1,7 +1,6 @@
 const gameMenu = document.querySelector(".game-menu");
 
 function selectMenuItem(selectedItem) {
-  if (!gameMenu) return;
   gameMenu.querySelectorAll(".game-menu-item").forEach((item) => {
     item.classList.toggle("is-selected", item === selectedItem);
   });
